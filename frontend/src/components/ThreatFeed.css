@@ -1,0 +1,166 @@
+.threat-feed {
+  padding: 20px;
+  border-top: 1px solid rgba(0, 255, 136, 0.3);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.threat-feed h2 {
+  color: #00ff88;
+  margin: 0 0 15px 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.feed-container {
+  overflow-y: auto;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.no-threats {
+  color: #888;
+  font-style: italic;
+  text-align: center;
+  padding: 20px;
+}
+
+.threat-item {
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid;
+  border-radius: 6px;
+  padding: 12px;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.threat-item.severity-low {
+  border-left-color: #4CAF50;
+}
+
+.threat-item.severity-medium {
+  border-left-color: #FFC107;
+}
+
+.threat-item.severity-high {
+  border-left-color: #FF9800;
+}
+
+.threat-item.severity-critical {
+  border-left-color: #F44336;
+  background: rgba(244, 67, 54, 0.1);
+}
+
+.threat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.threat-type {
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.threat-severity {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 10px;
+  letter-spacing: 0.5px;
+}
+
+.badge-low {
+  background: #4CAF50;
+  color: #000;
+}
+
+.badge-medium {
+  background: #FFC107;
+  color: #000;
+}
+
+.badge-high {
+  background: #FF9800;
+  color: #000;
+}
+
+.badge-critical {
+  background: #F44336;
+  color: #fff;
+}
+
+.threat-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.threat-location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.location-badge {
+  background: rgba(0, 204, 255, 0.2);
+  color: #00ccff;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 11px;
+  font-family: monospace;
+}
+
+.location-badge.source {
+  background: rgba(255, 152, 0, 0.2);
+  color: #FF9800;
+}
+
+.location-badge.target {
+  background: rgba(244, 67, 54, 0.2);
+  color: #F44336;
+}
+
+.arrow {
+  color: #666;
+}
+
+.threat-time {
+  color: #888;
+  font-size: 11px;
+}
+
+.feed-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.feed-container::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.feed-container::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 136, 0.3);
+  border-radius: 4px;
+}
+
+.feed-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 255, 136, 0.5);
+}
